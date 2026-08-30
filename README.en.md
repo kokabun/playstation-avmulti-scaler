@@ -44,8 +44,8 @@ Prices and stock can change and must be rechecked before ordering.
 |---|---:|---|---|
 | Retro Access PS2 Connector Kit | 1 | Rev.0 AV MULTI input. Select the **75Ω Coaxial Pro** cable option for its approximately 9 mm strain-relief opening; cable is not included | [Product page](https://retro-access.com/product/connector-kit-ps2/) |
 | Loose AV MULTI male plug | 2–3 | Spares and future all-12-pin adapter PCB prototypes | [Product page](https://retro-access.com/product/connector-male-ps/) |
-| TVP7002PZP | 2 | One Rev.0 video ADC plus one assembly/failure spare; use the PZP 100-pin HTQFP PowerPAD variant | [TI part page](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
-| Sipeed Tang Nano 9K | 1 | Socketed FPGA module; verify the GW1NR-9 family and board revision when ordering | [Official product documentation](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
+| TVP7002PZP | 2 | One Rev.0 video ADC plus one assembly/failure spare; use the PZP 100-pin HTQFP PowerPAD variant | [Mouser](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D) / [TI part page](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
+| Sipeed Tang Nano 9K | 1 | Socketed FPGA module; verify the GW1NR-9 family and board revision when ordering | [Akizuki](https://akizukidenshi.com/catalog/g/g117448/) / [Official product documentation](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
 
 Rev.0 also needs the following items, but they must not be ordered before their specifications are finalized:
 

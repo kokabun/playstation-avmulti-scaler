@@ -40,8 +40,8 @@ Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を
 |---|---:|---|---|
 | Retro Access PS2 Connector Kit | 1 | Rev.0のAV MULTI入力。ケーブルオプションは、約9mmの引出口を持つ **75Ω Coaxial Pro** を選択。ケーブル自体は付属しない | [製品ページ](https://retro-access.com/product/connector-kit-ps2/) |
 | AV MULTI Male単体プラグ | 2～3 | 予備および将来の全12pin Adapter PCB試作用 | [製品ページ](https://retro-access.com/product/connector-male-ps/) |
-| TVP7002PZP | 2 | Rev.0 Video ADC用1個と実装・故障時の予備1個。PZP 100pin HTQFP PowerPAD品を指定 | [TI製品・購入情報](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
-| Sipeed Tang Nano 9K | 1 | 差し込み式FPGAモジュール。購入時にGW1NR-9系および基板リビジョンを確認 | [公式製品資料](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
+| TVP7002PZP | 2 | Rev.0 Video ADC用1個と実装・故障時の予備1個。PZP 100pin HTQFP PowerPAD品を指定 | [Mouser](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D) / [TI製品情報](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
+| Sipeed Tang Nano 9K | 1 | 差し込み式FPGAモジュール。購入時にGW1NR-9系および基板リビジョンを確認 | [秋月電子](https://akizukidenshi.com/catalog/g/g117448/) / [公式製品資料](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
 
 次の部材もRev.0で必要ですが、仕様確定前には購入しません。
 

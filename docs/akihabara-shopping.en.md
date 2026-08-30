@@ -4,15 +4,24 @@
 
 Buy broadly reusable prototype supplies today, but defer electrically critical parts until calculations and pin planning are complete.
 
-## Reasonable purchases today
+## Reasonable Akizuki purchases today
 
-- Tang Nano 9K (one, record board revision)
-- Break-away 2.54 mm headers and socket strips totaling at least 48 positions
-- Candidate vertical and right-angle female DE-15 connectors
-- Several meters of thin flexible 75-ohm coax
-- AWG28–30-class heat-resistant insulated prototype wire
-- 0603/0805 prototype stock: 0.1 µF, 1 nF, 10 µF, 22 Ω, 0 Ω, 10 kΩ, and 4.7 kΩ
-- Test points, header pins, and several documented ferrite-bead candidates
+- [117448: Tang Nano 9K](https://akizukidenshi.com/catalog/g/g117448/)
+- Two [110300: cuttable 1×40 female socket strips](https://akizukidenshi.com/catalog/g/g110300/), cut into two independent 1×24 rows
+- [100026: solder-cup female DE-15](https://akizukidenshi.com/catalog/g/g100026/) for bench wiring only
+- [111640: AWG28-class ten-color wire](https://akizukidenshi.com/catalog/g/g111640/) for auxiliary and low-speed wiring
+- [114559: 0.1 µF X7R 1608M MLCC](https://akizukidenshi.com/catalog/g/g114559/)
+- [130343: 22-ohm 1608M resistor](https://akizukidenshi.com/catalog/g/g130343/) as a termination evaluation candidate
+- [111619: 0-ohm 1608M jumper](https://akizukidenshi.com/catalog/g/g111619/)
+- [112217: TEST-34 through-hole test point](https://akizukidenshi.com/catalog/g/g112217/)
+
+No confirmed thin 75-ohm coaxial cable was found at Akizuki. Do not substitute generic shielded wire whose characteristic impedance is unspecified.
+
+## Consolidated Mouser purchase after design freeze
+
+- [TVP7002PZP, Mouser 595-TVP7002PZP](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D): two planned
+- Final LDOs, oscillator, MLCCs, resistors, ferrite beads, ESD protection, buffers/logic, and production connectors
+- Record manufacturer part number, quantity, reference designator, substitution policy, and selection evidence
 
 ## Defer until the design is calculated
 
@@ -24,4 +33,3 @@ Buy broadly reusable prototype supplies today, but defer electrically critical p
 - Production Tang Nano sockets
 
 See the Japanese source for detailed quantities and store checks.
-

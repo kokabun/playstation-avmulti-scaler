@@ -69,7 +69,9 @@ Rev.0 also needs the following items, but they must not be ordered before their 
 
 ## Project status
 
-Planning and evidence gathering. No schematic values, PCB layout, or FPGA I/O map should be treated as final yet.
+As of 2026-08-30, planning, source collection, and initial purchase candidates are documented. No schematic, PCB layout, or FPGA implementation has been created yet; component values, power rails, clocks, and FPGA I/O assignments remain open.
+
+If the development machine or ChatGPT session changes, resume from [Development status and resumption guide](docs/status.en.md). It records frozen decisions, open issues, immediate next tasks, and repository setup instructions.
 
 ## Safety
 

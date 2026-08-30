@@ -12,7 +12,6 @@
 |---|---|---:|---|
 | Tang Nano 9K | [117448: Tang Nano 9K](https://akizukidenshi.com/catalog/g/g117448/) | 1 | GW1NR-9搭載品。購入した基板リビジョンを記録する |
 | Tang Nano用2.54mm socket | [110300: 分割ロングピンソケット（メス）1×40](https://akizukidenshi.com/catalog/g/g110300/) | 2 | それぞれ24極に切り、左右の独立した1×24列として使う試作候補。高さ8.5mm。実機との嵌合後にPCB footprintを確定 |
-| VGA試作用DE-15 female | [100026: Dサブコネクター15P・メス（半田付けタイプ）](https://akizukidenshi.com/catalog/g/g100026/) | 2 | ソルダーカップ／パネル取付品。配線試験用であり、最終PCB実装品ではない |
 | AV MULTI補助配線 | [111640: 耐熱電子ワイヤー1m×10色 AWG28相当](https://akizukidenshi.com/catalog/g/g111640/) | 1 | 3/6/7番ピン、I²C、制御、低速信号向け。75Ω映像線の代用にはしない |
 | 0.1µF MLCC | [114559: 0.1µF 100V X7R 1608M](https://akizukidenshi.com/catalog/g/g114559/) | 3パック（60個） | TVP7002デカップリング／RGB AC結合候補。最終数量は回路図で確定 |
 | 22Ωシリーズ抵抗 | [130343: チップ抵抗1608M 22Ω](https://akizukidenshi.com/catalog/g/g130343/) | 1パック | TVP7002デジタル出力終端の評価候補。商品は±5%なので最終BOMで再判定 |
@@ -22,7 +21,7 @@
 ## 秋月で適合品を確認できていないもの
 
 - **R/G/B/Sync用細径75Ω同軸線**: 秋月の細径シールド線には特性インピーダンス75Ωの記載を確認できないため代用しない。店頭で「75Ω、細径、柔軟、外径」を確認する
-- **PCB取付DE-15 female**: 上記100026はソルダーカップ品。最終PCB用は取付方向、固定脚、ねじ位置を確定してから選定する
+- **VGA用HD-15 female**: 秋月で、3列15ピンのHD-15／ミニD-sub female適合品を確認できなかった。標準D-sub 15ピン（2列）はVGAと非互換なので購入しない
 - **1nF MLCC 1608M**: 秋月で確認できた[116111](https://akizukidenshi.com/catalog/g/g116111/)は0603M（0.6×0.3mm）で手実装には小さすぎるため推奨から外す
 - **10µF MLCC、4.7kΩ／10kΩ pull-up、フェライトビーズ**: 回路条件確定後にMouserの一括BOMへ入れる
 
@@ -36,7 +35,8 @@
 - 1nF、10µFを含む最終MLCC一式
 - 精度・電力・packageを確定した抵抗一式
 - ferrite bead、ESD保護素子、必要なbuffer／logic
-- 最終PCB取付DE-15、電源connector、その他の機構部品
+- VGA用HD-15 female候補: [HARTING 09561525612（Mouser 617-09-56-152-5612）](https://www.mouser.jp/ProductDetail/HARTING/09561525612?qs=qa49y27LPCGeAmTrXDjALA%3D%3D)。3列15ピン、female、right-angle、through-hole、4-40 UNC。datasheetのfootprintとVGA cableの嵌合をPCB確定前に照合する
+- 電源connector、その他の機構部品
 
 Mouserの注文表には、Mouser番号だけでなくメーカー型番、メーカー、数量、回路参照記号、代替可否、選定根拠を記録します。
 
@@ -54,6 +54,6 @@ Mouserの注文表には、Mouser番号だけでなくメーカー型番、メ�
 
 - Tang Nano 9Kの両側headerが実装済みか、付属するか
 - socketへ挿したときUSB-C、button、microSD、HDMI、LCD FPCへアクセスできる高さか
-- DE-15の固定脚、ねじ、基板端からの張り出し寸法
+- HD-15（3列15ピン）の固定脚、4-40ねじ、基板端からの張り出し寸法
 - 同軸線4本と細線を束ねた外径がRetro Accessの約9mm引出口に収まるか
 - MLCCと抵抗のサイズ、誘電体、許容差、定格を袋へ記録できるか

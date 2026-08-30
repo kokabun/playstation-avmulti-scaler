@@ -1,52 +1,53 @@
 # PlayStation AV MULTI Scaler
 
-An open hardware/FPGA project for digitizing Sony PlayStation AV MULTI video and producing a low-latency progressive output.
+[English](README.en.md)
 
-The first hardware revision is intentionally a bring-up platform: it prioritizes observable signals, replaceable modules, and rapid iteration over connector and enclosure polish.
+Sony PlayStation 1 / 2 / 3のAV MULTI映像を入力し、低遅延でデジタイズ・映像処理・プログレッシブ出力するオープンなハードウェア／FPGAプロジェクトです。
 
-## Rev.0 target
+Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を交換でき、問題を切り分けやすいbring-up基板を優先します。
 
-- Source: PS1/PS2/PS3 AV MULTI, with PS1 RGB as the first bring-up target
-- Input assembly: Retro Access PS2 Connector Kit
-  - Use the kit PCB for the signals it exposes
-  - Bring pins 3, 6, and 7 out with fine insulated wire where required
+## Rev.0の対象
+
+- 入力元: PS1 / PS2 / PS3 AV MULTI。最初のbring-up対象はPS1 RGB
+- 入力部: Retro Access PS2 Connector Kit。必要な3、6、7番ピンは細い絶縁線で直接取り出す
 - Video ADC: TI TVP7002PZP
-- FPGA module: socketed Sipeed Tang Nano 9K (GW1NR-9 family)
-- Internal video representation: RGB888
-- Initial processing modes:
-  - 240p to progressive Line2x
-  - 480i to progressive Bob deinterlace
-- Rev.0 output: VGA (DE-15) through an RGB565 resistor DAC, plus HSYNC/VSYNC
-- Development priority: obtain a stable picture, then measure and refine
+- FPGAモジュール: 差し込み式Sipeed Tang Nano 9K（GW1NR-9系）
+- 内部映像形式: RGB888
+- 初期映像処理: 240p Line2x、480i Bob
+- Rev.0出力: RGB565抵抗DACおよびHSYNC/VSYNCによるVGA（DE-15）出力
+- 開発優先順位: 安定した映像を出し、測定後に画質を改善する
 
-## Explicit non-goals for Rev.0
+## Rev.0で対象外とするもの
 
-- A production-ready AV MULTI adapter or enclosure
-- Final support for every PS1/PS2/PS3 video mode
-- A high-performance RGB888 video DAC
-- Finalized component values or FPGA pin assignments before reference designs and electrical constraints are verified
+- 製品版相当のAV MULTIアダプターや筐体
+- PS1 / PS2 / PS3の全映像モードへの最終対応
+- 高性能RGB888 Video DAC
+- 参照回路と電気的制約を確認する前の部品値やFPGAピン割り当ての確定
 
-## Planned evolution
+## 将来拡張
 
-- Full 12-pin AV MULTI plug to a small adapter PCB
-- Short FFC between the adapter and main PCB
-- RGB888 video DAC output
-- PS2/PS3 RGB and YPbPr input modes
-- Cleaner mechanical design and protection suitable for repeated use
+- 全12pin対応AV MULTIプラグと小型Adapter PCB
+- Adapter PCBとMain PCBを接続する短いFFC
+- RGB888 Video DAC出力
+- PS2 / PS3 RGBおよびYPbPr入力
+- 繰り返し使用に適した機構設計と保護回路
 
-## Repository map
+## ドキュメント
 
-- `docs/architecture.md` — system boundaries, signal flow, and processing model
-- `docs/rev0-plan.md` — staged Rev.0 design and bring-up plan
-- `docs/references.md` — source URLs and what each source supports
-- `hardware/BOM.md` — preliminary BOM with confidence and TODO status
-- `hardware/README.md` — intended KiCad structure and schematic-sheet plan
-- `firmware/README.md` — FPGA/bring-up work breakdown
+現時点では次の詳細資料が英語で作成されています。大きく更新する際に日本語を正本とする構成へ移行します。
 
-## Project status
+- [アーキテクチャ（英語）](docs/architecture.md)
+- [Rev.0計画（英語）](docs/rev0-plan.md)
+- [根拠資料一覧（英語）](docs/references.md)
+- [予備BOM（英語）](hardware/BOM.md)
+- [ハードウェア構成（英語）](hardware/README.md)
+- [FPGA／制御計画（英語）](firmware/README.md)
+- [開発・ドキュメント・コミット規約](AGENTS.md)
 
-Planning and evidence gathering. No schematic values, PCB layout, or FPGA I/O map should be treated as final yet.
+## 現在の状態
 
-## Safety
+計画および根拠資料の収集段階です。回路図の部品値、PCBレイアウト、FPGA I/O割り当ては、まだ確定仕様ではありません。
 
-AV MULTI connectors and console outputs can be damaged by incorrect wiring or contention. Verify connector orientation, signal identity, voltage levels, termination, and ground continuity before connecting a console. Use current-limited bench power for first board bring-up.
+## 安全上の注意
+
+誤配線や信号の競合により、AV MULTIコネクタやゲーム機の出力を破損する可能性があります。接続前にコネクタの向き、信号、電圧、終端およびGND導通を確認し、初回bring-upでは電流制限付き電源を使用します。

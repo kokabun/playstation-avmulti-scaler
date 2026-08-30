@@ -1,0 +1,21 @@
+# KiCad generated/backups
+*-backups/
+*.bak
+*.bck
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+
+# FPGA build products
+build/
+impl/
+*.fs
+*.bin
+*.bit
+*.rpt
+
+# Editor/OS
+.DS_Store
+*.swp
+

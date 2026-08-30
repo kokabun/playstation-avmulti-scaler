@@ -16,11 +16,18 @@ Buy broadly reusable prototype supplies today, but defer electrically critical p
 
 No confirmed thin 75-ohm coaxial cable was found at Akizuki. Do not substitute generic shielded wire whose characteristic impedance is unspecified. Akizuki item 100026 is a standard two-row 15-pin D-sub and is **not VGA-compatible**; do not buy it for this project.
 
+## Marutsu VGA connector candidates
+
+- [CviLux CD0515S21G0-C](https://www.marutsu.co.jp/GoodsListNavi.jsp?narrow1Cond=CviLux&path=210011): female high-density three-row 15-position, right-angle through-hole, with #4-40 UNC hardware
+- [GB DJ-VGA14.5](https://www.marutsu.co.jp/pc/i/838015/): female three-row 15-position PCB VGA socket; listed as limited stock
+
+Do not assume these candidates share a PCB footprint with each other or with the Mouser HARTING part. Freeze one MPN and verify its data-sheet drawing before PCB layout.
+
 ## Consolidated Mouser purchase after design freeze
 
 - [TVP7002PZP, Mouser 595-TVP7002PZP](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D): two planned
 - Final LDOs, oscillator, MLCCs, resistors, ferrite beads, ESD protection, and buffers/logic
-- VGA connector candidate: [HARTING 09561525612, Mouser 617-09-56-152-5612](https://www.mouser.jp/ProductDetail/HARTING/09561525612?qs=qa49y27LPCGeAmTrXDjALA%3D%3D), a female three-row 15-position high-density D-sub, right-angle through-hole, with 4-40 UNC hardware
+- VGA connector candidate retained: [HARTING 09561525612, Mouser 617-09-56-152-5612](https://www.mouser.jp/ProductDetail/HARTING/09561525612?qs=qa49y27LPCGeAmTrXDjALA%3D%3D), a female three-row 15-position high-density D-sub, right-angle through-hole, with 4-40 UNC hardware
 - Record manufacturer part number, quantity, reference designator, substitution policy, and selection evidence
 
 ## Defer until the design is calculated

@@ -25,6 +25,17 @@
 - **1nF MLCC 1608M**: 秋月で確認できた[116111](https://akizukidenshi.com/catalog/g/g116111/)は0603M（0.6×0.3mm）で手実装には小さすぎるため推奨から外す
 - **10µF MLCC、4.7kΩ／10kΩ pull-up、フェライトビーズ**: 回路条件確定後にMouserの一括BOMへ入れる
 
+## マルツで確認するVGAコネクタ
+
+Mouser候補は残し、秋葉原で購入できる可能性があるHD-15 femaleを併記します。
+
+| 優先 | 商品 | 確認済み仕様 | 注意 |
+|---|---|---|---|
+| 第1候補 | [CviLux CD0515S21G0-C: ミニD-SUB 15Pメス、基板取付、固定具付](https://www.marutsu.co.jp/GoodsListNavi.jsp?narrow1Cond=CviLux&path=210011) | 高密度3列15ピン、female、right-angle、through-hole、#4-40 UNC固定具 | 商品一覧から型番で確認。購入前にリンク先datasheetのfootprint寸法を保存する |
+| 店頭候補 | [GB DJ-VGA14.5: VGA用基板ソケット3列15ピン](https://www.marutsu.co.jp/pc/i/838015/) | ミニD-SUB female、3列15ピン、基板取付 | 在庫限り表示。固定ねじ規格とfootprint寸法をdatasheetで確認してから購入する |
+
+マルツで実物を購入できる場合も、PCB footprintは型番ごとに異なる可能性があるため、Mouser品との共通footprintを推測しません。採用品を1型番に固定してからKiCad footprintを作成します。
+
 ## Mouserで一括購入するもの
 
 回路図、電源計算、I/O割り当て、footprintが確定した後に、メーカー型番を固定して一括発注します。
@@ -35,7 +46,7 @@
 - 1nF、10µFを含む最終MLCC一式
 - 精度・電力・packageを確定した抵抗一式
 - ferrite bead、ESD保護素子、必要なbuffer／logic
-- VGA用HD-15 female候補: [HARTING 09561525612（Mouser 617-09-56-152-5612）](https://www.mouser.jp/ProductDetail/HARTING/09561525612?qs=qa49y27LPCGeAmTrXDjALA%3D%3D)。3列15ピン、female、right-angle、through-hole、4-40 UNC。datasheetのfootprintとVGA cableの嵌合をPCB確定前に照合する
+- VGA用HD-15 female候補（継続）: [HARTING 09561525612（Mouser 617-09-56-152-5612）](https://www.mouser.jp/ProductDetail/HARTING/09561525612?qs=qa49y27LPCGeAmTrXDjALA%3D%3D)。3列15ピン、female、right-angle、through-hole、4-40 UNC。マルツ候補とは別footprintとして扱い、採用品確定後にPCBへ反映する
 - 電源connector、その他の機構部品
 
 Mouserの注文表には、Mouser番号だけでなくメーカー型番、メーカー、数量、回路参照記号、代替可否、選定根拠を記録します。

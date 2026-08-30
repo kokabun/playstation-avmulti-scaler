@@ -63,6 +63,8 @@ Rev.0 also needs the following items, but they must not be ordered before their 
 - `hardware/BOM.md` — preliminary BOM with confidence and TODO status
 - `hardware/README.md` — intended KiCad structure and schematic-sheet plan
 - `firmware/README.md` — FPGA/bring-up work breakdown
+- `docs/acknowledgements.en.md` — upstream credits, provenance, and licensing policy
+- `docs/akihabara-shopping.en.md` — Rev.0 shopping checklist
 
 ## Project status
 

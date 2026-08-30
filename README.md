@@ -62,6 +62,8 @@ Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を
 - [ハードウェア構成（英語）](hardware/README.md)
 - [FPGA／制御計画（英語）](firmware/README.md)
 - [開発・ドキュメント・コミット規約](AGENTS.md)
+- [謝辞・参照プロジェクト・ライセンス方針](docs/acknowledgements.md)
+- [秋葉原・Rev.0購入チェックリスト](docs/akihabara-shopping.md)
 
 ## 現在の状態
 

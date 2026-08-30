@@ -57,7 +57,7 @@ GitHub公開後は次の手順を使用します。
 git clone https://github.com/kokabun/playstation-avmulti-scaler.git
 cd playstation-avmulti-scaler
 git config user.name kokabun
-git config user.email 45785712+kokabun@users.noreply.github.com
+git config user.email "<GitHub Settingsに表示されるnoreplyアドレス>"
 git status
 ```
 

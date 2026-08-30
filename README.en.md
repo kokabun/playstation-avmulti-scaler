@@ -46,13 +46,14 @@ Prices and stock can change and must be rechecked before ordering.
 | Loose AV MULTI male plug | 2–3 | Spares and future all-12-pin adapter PCB prototypes | [Product page](https://retro-access.com/product/connector-male-ps/) |
 | TVP7002PZP | 2 | One Rev.0 video ADC plus one assembly/failure spare; use the PZP 100-pin HTQFP PowerPAD variant | [Mouser](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D) / [TI part page](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
 | Sipeed Tang Nano 9K | 1 | Socketed FPGA module; verify the GW1NR-9 family and board revision when ordering | [Akizuki](https://akizukidenshi.com/catalog/g/g117448/) / [Official product documentation](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
+| CviLux CD0515S21G0-C | 1 | Primary Rev.0 VGA-output candidate: female three-row 15-position HD-15, right-angle through-hole. Freeze the footprint only after checking the purchased part against its data sheet | [Marutsu](https://www.marutsu.co.jp/GoodsDetail.jsp?q=CviLux%20CD0515S21G0-C&salesGoodsCode=3165811&shopNo=3) |
 
 Rev.0 also needs the following items, but they must not be ordered before their specifications are finalized:
 
 - Tang Nano 9K female headers
 - Thin 75-ohm coaxial cable for R/G/B/sync
 - Fine insulated wire for AV MULTI contacts 3/6/7
-- PCB-mount DE-15 female connector
+- VGA connector footprint, after verifying the CviLux pin layout, mounting holes, and board-edge position; Mouser HARTING 09561525612 remains an alternative
 - Termination, coupling and protection parts, LDOs, oscillator, decoupling, and RGB565 resistor-DAC parts
 
 ## Repository map

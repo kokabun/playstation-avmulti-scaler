@@ -42,13 +42,14 @@ Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を
 | AV MULTI Male単体プラグ | 2～3 | 予備および将来の全12pin Adapter PCB試作用 | [製品ページ](https://retro-access.com/product/connector-male-ps/) |
 | TVP7002PZP | 2 | Rev.0 Video ADC用1個と実装・故障時の予備1個。PZP 100pin HTQFP PowerPAD品を指定 | [Mouser](https://www.mouser.jp/ProductDetail/Texas-Instruments/TVP7002PZP?qs=0OHPnBYoB%2FlgaFLCNIkynQ%3D%3D) / [TI製品情報](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
 | Sipeed Tang Nano 9K | 1 | 差し込み式FPGAモジュール。購入時にGW1NR-9系および基板リビジョンを確認 | [秋月電子](https://akizukidenshi.com/catalog/g/g117448/) / [公式製品資料](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
+| CviLux CD0515S21G0-C | 1 | Rev.0 VGA出力の第一候補。HD-15 female、3列15ピン、right-angle、through-hole。購入後に現物とdatasheetでfootprintを確定 | [マルツ](https://www.marutsu.co.jp/GoodsDetail.jsp?q=CviLux%20CD0515S21G0-C&salesGoodsCode=3165811&shopNo=3) |
 
 次の部材もRev.0で必要ですが、仕様確定前には購入しません。
 
 - Tang Nano 9K用female header: ピン数、高さ、実装間隔、向きを実測後に選定
 - R/G/B/Sync用細径75Ω同軸線: 外径、減衰、柔軟性、シールド処理を確認して選定
 - 3/6/7番ピン用細径絶縁線: 線径、耐熱性、ストレインリリーフ方法を確認して選定
-- VGA用DE-15 female connector: PCB取付方向と機構寸法を確定後に選定
+- VGAコネクタのfootprint: CviLux現物の端子配列、取付穴、基板端位置を確認後に確定。MouserのHARTING 09561525612は代替候補として維持
 - 終端／結合／保護部品、LDO、発振器、デカップリング、RGB565抵抗DAC: 回路計算と一次資料の確認後に値と型番を確定
 
 ## ドキュメント

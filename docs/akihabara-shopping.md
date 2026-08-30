@@ -31,10 +31,10 @@ Mouser候補は残し、秋葉原で購入できる可能性があるHD-15 femal
 
 | 優先 | 商品 | 確認済み仕様 | 注意 |
 |---|---|---|---|
-| 第1候補 | [CviLux CD0515S21G0-C: ミニD-SUB 15Pメス、基板取付、固定具付](https://www.marutsu.co.jp/GoodsListNavi.jsp?narrow1Cond=CviLux&path=210011) | 高密度3列15ピン、female、right-angle、through-hole、#4-40 UNC固定具 | 商品一覧から型番で確認。購入前にリンク先datasheetのfootprint寸法を保存する |
-| 店頭候補 | [GB DJ-VGA14.5: VGA用基板ソケット3列15ピン](https://www.marutsu.co.jp/pc/i/838015/) | ミニD-SUB female、3列15ピン、基板取付 | 在庫限り表示。固定ねじ規格とfootprint寸法をdatasheetで確認してから購入する |
+| **Rev.0第一採用候補** | [CviLux CD0515S21G0-C: ミニD-SUB 15Pメス、基板取付、固定具付](https://www.marutsu.co.jp/GoodsDetail.jsp?q=CviLux%20CD0515S21G0-C&salesGoodsCode=3165811&shopNo=3) | 高密度3列15ピン、female、right-angle、through-hole、#4-40 UNC固定具 | マルツ秋葉原店の店頭在庫表示あり。来店時に再確認し、購入後に現物とdatasheetを照合してfootprintを確定する |
+| 店頭の第2候補 | [GB DJ-VGA14.5: VGA用基板ソケット3列15ピン](https://www.marutsu.co.jp/pc/i/838015/) | ミニD-SUB female、3列15ピン、基板取付 | 在庫限り表示。固定ねじ規格とfootprint寸法をdatasheetで確認してから購入する |
 
-マルツで実物を購入できる場合も、PCB footprintは型番ごとに異なる可能性があるため、Mouser品との共通footprintを推測しません。採用品を1型番に固定してからKiCad footprintを作成します。
+Rev.0はCviLux品を第一候補とします。ただしPCB footprintは型番ごとに異なる可能性があるため、Mouser品との共通footprintを推測しません。購入した現物とdatasheetを照合し、採用品を1型番に固定してからKiCad footprintを作成します。
 
 ## Mouserで一括購入するもの
 

@@ -18,10 +18,10 @@ No confirmed thin 75-ohm coaxial cable was found at Akizuki. Do not substitute g
 
 ## Marutsu VGA connector candidates
 
-- [CviLux CD0515S21G0-C](https://www.marutsu.co.jp/GoodsListNavi.jsp?narrow1Cond=CviLux&path=210011): female high-density three-row 15-position, right-angle through-hole, with #4-40 UNC hardware
-- [GB DJ-VGA14.5](https://www.marutsu.co.jp/pc/i/838015/): female three-row 15-position PCB VGA socket; listed as limited stock
+- **Primary Rev.0 candidate:** [CviLux CD0515S21G0-C](https://www.marutsu.co.jp/GoodsDetail.jsp?q=CviLux%20CD0515S21G0-C&salesGoodsCode=3165811&shopNo=3): female high-density three-row 15-position, right-angle through-hole, with #4-40 UNC hardware. The Marutsu Akihabara store page shows in-store stock; recheck on arrival, then compare the purchased part with its data sheet before freezing the footprint.
+- **Secondary store candidate:** [GB DJ-VGA14.5](https://www.marutsu.co.jp/pc/i/838015/): female three-row 15-position PCB VGA socket; listed as limited stock
 
-Do not assume these candidates share a PCB footprint with each other or with the Mouser HARTING part. Freeze one MPN and verify its data-sheet drawing before PCB layout.
+Do not assume these candidates share a PCB footprint with each other or with the Mouser HARTING part. Rev.0 prefers the CviLux part, but the purchased MPN and its data-sheet drawing must be verified before PCB layout.
 
 ## Consolidated Mouser purchase after design freeze
 

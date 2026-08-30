@@ -32,6 +32,25 @@ Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を
 - PS2 / PS3 RGBおよびYPbPr入力
 - 繰り返し使用に適した機構設計と保護回路
 
+## 購入予定部材
+
+数量と選択が決まっている主要部材です。価格と在庫は変動するため、発注時にリンク先で再確認します。
+
+| 部材 | 予定数量 | 選択・用途 | リンク |
+|---|---:|---|---|
+| Retro Access PS2 Connector Kit | 1 | Rev.0のAV MULTI入力。ケーブルオプションは、約9mmの引出口を持つ **75Ω Coaxial Pro** を選択。ケーブル自体は付属しない | [製品ページ](https://retro-access.com/product/connector-kit-ps2/) |
+| AV MULTI Male単体プラグ | 2～3 | 予備および将来の全12pin Adapter PCB試作用 | [製品ページ](https://retro-access.com/product/connector-male-ps/) |
+| TVP7002PZP | 2 | Rev.0 Video ADC用1個と実装・故障時の予備1個。PZP 100pin HTQFP PowerPAD品を指定 | [TI製品・購入情報](https://www.ti.com/product/TVP7002/part-details/TVP7002PZP) |
+| Sipeed Tang Nano 9K | 1 | 差し込み式FPGAモジュール。購入時にGW1NR-9系および基板リビジョンを確認 | [公式製品資料](https://wiki.sipeed.com/hardware/en/tang/Tang-Nano-9K/Nano-9K) |
+
+次の部材もRev.0で必要ですが、仕様確定前には購入しません。
+
+- Tang Nano 9K用female header: ピン数、高さ、実装間隔、向きを実測後に選定
+- R/G/B/Sync用細径75Ω同軸線: 外径、減衰、柔軟性、シールド処理を確認して選定
+- 3/6/7番ピン用細径絶縁線: 線径、耐熱性、ストレインリリーフ方法を確認して選定
+- VGA用DE-15 female connector: PCB取付方向と機構寸法を確定後に選定
+- 終端／結合／保護部品、LDO、発振器、デカップリング、RGB565抵抗DAC: 回路計算と一次資料の確認後に値と型番を確定
+
 ## ドキュメント
 
 現時点では次の詳細資料が英語で作成されています。大きく更新する際に日本語を正本とする構成へ移行します。

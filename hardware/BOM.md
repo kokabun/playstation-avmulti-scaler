@@ -1,5 +1,9 @@
 # Preliminary Bill of Materials
 
+追加部材候補は[9K接続設計](nano9k-design.md)に記載。40pin/8pin FPC、9channelレベル変換、1.8V電源、起動回路が必要。型番・値は未確定。
+
+2026-09-05: See the [Japanese circuit/procurement update](rev0-circuit-plan.md) ([English](rev0-circuit-plan.en.md)). It supersedes the older VGA connector TBD below: CviLux CD0515S21G0-C is primary, HARTING 09561525612 remains an alternate. Store purchases are reported complete but individual items remain to be reconciled.
+
 This is a planning BOM, not a purchasing BOM. `TBD` means the part/value must be derived and reviewed before ordering.
 
 | Block | Ref/descriptive item | Qty | Candidate / requirement | Status |
@@ -39,4 +43,3 @@ This is a planning BOM, not a purchasing BOM. `TBD` means the part/value must be
 - Confirm assembly capability for the exposed PowerPAD package.
 - Verify every connector orientation against mechanical drawings and physical samples.
 - Attach calculations/references to every analog-path and DAC value.
-

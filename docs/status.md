@@ -2,7 +2,16 @@
 
 [English translation](status.en.md)
 
-最終更新: 2026-08-30
+最終更新: 2026-09-05
+
+最新: [9K端子設計](../hardware/nano9k-design.md)、KiCad接続図、端子CSVを追加。
+48本の重複なし割当とnetlist一致を検証。LEDパッド追加・9channel変換が条件。RGB565 RTLも追加。
+次は対向回路（ADC、起動制御、変換、DAC）を作図し、26件のisolated-label ERC警告を実接続で解消する。
+
+作業branch: `design/fpga-rev0`。ライン複製RTLと単体テストを追加済み。
+[FPGA先行設計](fpga-preflight.md)と[回路接続案](../hardware/rev0-circuit-plan.md)から再開する。
+48 GPIO要求の解決が次の構成判断。秋葉原購入完了の報告あり、型番・数量の個別照合はTODO。
+以下の未着手記載のうちFPGA RTLは一部着手済み。完全な映像処理、KiCad回路図、PCBは未完成。
 
 この文書は、macOS上のChatGPTアプリのセッションや作業場所が変わっても、リポジトリだけを基準に開発を再開できるようにするための引き継ぎ資料です。
 

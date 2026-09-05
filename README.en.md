@@ -69,6 +69,10 @@ Rev.0 also needs the following items, but they must not be ordered before their 
 
 ## Project status
 
+See the [9K-only interface draft](hardware/nano9k-design.en.md): 48 GPIO using headers, FPC and an LED tap; nine translated channels and board modifications are required. KiCad currently covers the module interface only. The RGB565 formatter passes all 65,536 codes. ADC, power, DAC and PCB remain unfinished.
+
+2026-09-05: branch `design/fpga-rev0` adds [FPGA preflight](docs/fpga-preflight.en.md), a tested line-replay primitive, and a [circuit plan](hardware/rev0-circuit-plan.en.md). The 48-GPIO requirement exceeds the module header capacity. Full Line2x/Bob, KiCad schematics and PCB remain unfinished. The following paragraph records the initial planning state.
+
 As of 2026-08-30, planning, source collection, and initial purchase candidates are documented. No schematic, PCB layout, or FPGA implementation has been created yet; component values, power rails, clocks, and FPGA I/O assignments remain open.
 
 If the development machine or ChatGPT session changes, resume from [Development status and resumption guide](docs/status.en.md). It records frozen decisions, open issues, immediate next tasks, and repository setup instructions.

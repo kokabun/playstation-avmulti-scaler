@@ -2,7 +2,11 @@
 
 [日本語](status.md)
 
-Last updated: 2026-08-30
+Last updated: 2026-09-05
+
+Latest: [9K interface](../hardware/nano9k-design.en.md), KiCad and CSV verified for 48 unique GPIO and netlist agreement. LED tap and nine translated channels are required. RGB565 RTL added. Next: ADC, start-up, translation and DAC circuits; resolve the 26 isolated-label ERC warnings through real connections.
+
+Active branch: `design/fpga-rev0`. A line-replay primitive and tests now exist; the older not-started RTL entry below is superseded. Resume from [FPGA preflight](fpga-preflight.en.md) and [circuit plan](../hardware/rev0-circuit-plan.en.md). Resolve the 48-GPIO requirement next. Akihabara purchases are reported complete; individual MPNs and quantities remain unverified. Full video processing, KiCad schematics and PCB remain unfinished.
 
 This file is the handoff record for resuming development after changing the macOS workstation or losing the ChatGPT app session.
 

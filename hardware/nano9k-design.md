@@ -1,7 +1,5 @@
 # Tang Nano 9K 接続設計・回路図初稿
 
-[English](nano9k-design.en.md)
-
 2026-09-05 / branch `design/fpga-rev0`。改造を含む案の検討についてユーザー了承済み。
 **条件付き接続案**。現物改造、電源投入、PCB製造の指示ではない。
 

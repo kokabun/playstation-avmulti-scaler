@@ -1,7 +1,5 @@
 # PlayStation AV MULTI Scaler
 
-[English](README.en.md)
-
 Sony PlayStation 1 / 2 / 3のAV MULTI映像を入力し、低遅延でデジタイズ・映像処理・プログレッシブ出力するオープンなハードウェア／FPGAプロジェクトです。
 
 Rev.0は完成品の小型化よりも、信号を観測しやすく、部品を交換でき、問題を切り分けやすいbring-up基板を優先します。

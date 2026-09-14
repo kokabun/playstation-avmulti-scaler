@@ -2,7 +2,7 @@
 
 追加部材候補は[9K接続設計](nano9k-design.md)に記載。40pin/8pin FPC、9channelレベル変換、1.8V電源、起動回路が必要。型番・値は未確定。
 
-2026-09-05: See the [Japanese circuit/procurement update](rev0-circuit-plan.md) ([English](rev0-circuit-plan.en.md)). It supersedes the older VGA connector TBD below: CviLux CD0515S21G0-C is primary, HARTING 09561525612 remains an alternate. Store purchases are reported complete but individual items remain to be reconciled.
+2026-09-05: [回路接続案・調達情報の更新](rev0-circuit-plan.md)を参照。下表の旧VGAコネクタ未確定記述より新しい情報として、CviLux CD0515S21G0-Cを第一候補、HARTING 09561525612を代替候補とする。店頭購入は完了報告済みだが、個別の型番と数量は照合が必要。
 
 This is a planning BOM, not a purchasing BOM. `TBD` means the part/value must be derived and reviewed before ordering.
 

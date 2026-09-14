@@ -3,8 +3,6 @@
 更新: [9K端子設計](../hardware/nano9k-design.md)でheader＋FPC＋LEDパッドの48GPIO案を作成。
 9channelレベル変換と改造が条件。RGB565 formatterを追加済み。以下の未実装記載のRGB565変換部分は更新済み。
 
-[English](fpga-preflight.en.md)
-
 作業branch: `design/fpga-rev0`。設計開始段階であり、製造可能な回路・bitstreamではありません。
 
 ## 成立性

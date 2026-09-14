@@ -2,8 +2,6 @@
 
 更新: [9K限定の端子設計・KiCad接続初稿](nano9k-design.md)を参照。元のブロック案を具体化しています。
 
-[English](rev0-circuit-plan.en.md)
-
 2026-09-05。これは回路図化前の接続仕様案。製造用KiCad回路図、ERC済みnetlist、確定BOMではない。
 [I/O成立性の課題](../docs/fpga-preflight.md)を解決するまでmodule接続を固定しない。
 

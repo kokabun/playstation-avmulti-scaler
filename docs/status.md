@@ -1,7 +1,5 @@
 # 開発状況と再開手順
 
-[English translation](status.en.md)
-
 最終更新: 2026-09-05
 
 最新: [9K端子設計](../hardware/nano9k-design.md)、KiCad接続図、端子CSVを追加。
@@ -21,7 +19,7 @@
 - 既定branch: `main`
 - 段階: Rev.0の要件整理、一次資料収集、購入候補選定
 - 未着手: KiCad回路図、PCB layout、FPGA RTL、制御firmware、実機bring-up
-- ドキュメントの正本: 日本語。英訳は対応する `.en.md`
+- ドキュメントの正本: 日本語
 - コミット規約: Conventional Commits 1.0.0
 - Git作者: `kokabun`、GitHub提供の非公開用`noreply`アドレス
 
@@ -72,7 +70,7 @@ git status
 
 最初に `README.md`、`AGENTS.md`、この文書、`docs/rev0-plan.md`、`hardware/BOM.md` を読みます。ChatGPTや他のAIエージェントには、次のように依頼できます。
 
-> このリポジトリのAGENTS.mdとdocs/status.mdを読み、未確定事項を推測で確定せず、次の設計タスクから作業を再開してください。日本語文書を正本とし、変更後は対応する英訳と現在地も更新してください。
+> このリポジトリのAGENTS.mdとdocs/status.mdを読み、未確定事項を推測で確定せず、次の設計タスクから作業を再開してください。日本語文書を正本とし、変更後は現在地も更新してください。
 
 ## 状態更新ルール
 
